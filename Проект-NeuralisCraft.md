@@ -12,5 +12,5 @@ NeuralisCraft - это молодой проект, который был раз
 ## _ BlockBust _
 ![,kjr,fn](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/a25a17b8-67eb-47b6-9387-c9739e34ccc4)
 
-modrinth разработчика - _https://www.modrinth.com/user/_BlockBust__
+modrinth разработчика - [modrinth/_BlockBust_](https://www.modrinth.com/user/_BlockBust_)
 
