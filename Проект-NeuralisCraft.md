@@ -8,3 +8,9 @@ NeuralisCraft - это молодой проект, который был раз
 Основу сборки составляют три мода: это Create, Origins и BetterEnd.
 
 # Разработчики
+
+## _ BlockBust _
+![,kjr,fn](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/a25a17b8-67eb-47b6-9387-c9739e34ccc4)
+
+modrinth разработчика - https://www.modrinth.com/user/_BlockBust_
+
