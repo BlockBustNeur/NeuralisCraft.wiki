@@ -57,3 +57,37 @@ Clockwork: Create x Valkyrien Skies — это дополнение как дл�
 
 Мод Minecraft для создания больших пушек с помощью мода Create.
 
+### Create: Numismatics
+
+![изображение](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/3ded65b2-747c-4c18-9ae8-9f47fde752a1)
+
+Нумизматика — это совершенно новый валютный мод, который может похвастаться простыми в использовании системами для простых магазинов, а также оставляет место для ваших самых смелых мечтаний о краснокаменном капитализме.
+
+### Create: Steam 'n' Rails
+![изображение](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/bb69b21b-03cf-4aa8-b23c-43f8db502500)
+
+Все за мод, посвященный расширению возможностей железнодорожной системы Create. Мы превращаем базовую логистическую систему в обширную и эстетичную интеграцию железных дорог в Minecraft.
+
+### Exposure
+
+![изображение](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/99e4c420-e277-4591-a67c-60930e71d668)
+
+Мод камеры с акцентом на процесс и эстетику
+
+### Create: Extended Cogwheels
+
+![изображение](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/0de4ba85-9698-4781-871e-24f46a5af8b4)
+
+Этот мод является дополнением к [Create,](https://www.curseforge.com/minecraft/mc-mods/create) добавляющим новые материалы к зубчатым колесам, которые помогут с украшением и организацией.
+
+### Create: Interiors
+
+![изображение](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/f501bfb0-494b-4d2d-b5f2-64b78981b4ed)
+
+Дополнение к моду Create, добавляющее новую мебель.
+
+### Create Deco
+
+![изображение](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/a1d384c2-766a-43cb-ad24-a648fa35e166)
+
+Create Deco — лучший мод, позволяющий вывести ваши индустриальные, городские или стимпанк-постройки на новый уровень. Create Deco безупречно интегрируется с существующим набором строительных блоков в Create: от подиумов до ламп в клетках, от транспортных контейнеров до листового металла.
