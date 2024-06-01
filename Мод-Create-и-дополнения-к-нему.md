@@ -32,3 +32,28 @@ Create позволяет автоматизировать многие проц
 
 
 Мод Create для Minecraft — отличный выбор для тех, кто хочет создавать сложные и интересные механизмы и автоматизированные системы в игре. Благодаря своим возможностям и функциям, он позволяет игрокам воплотить свои самые смелые идеи и фантазии в мире Minecraft.
+
+
+## Дополнения
+### Clockwork
+![a1c7ab7079e96e864d8e8fab7f5bd039a7095ec2](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/08cc51e4-5d18-4250-82e6-48da2f41398a)
+Clockwork: Create x Valkyrien Skies — это дополнение как для VS2, так и для Create, которое действует как связующее звено между двумя модами, предоставляя функции, позволяющие как парить с VS2, используя механику Create, так и наполнять сборочные линии Create физикой и хаосом!
+Сейчас он находится в ранней альфа-состоянии, поэтому следует ожидать ошибок!
+
+### Crate Delight - Farmer's Delight
+![изображение](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/68969f48-3804-41c2-b070-f62139d4bef2)
+
+Еще больше ящиков и сумок для Farmer's Delight, которые сэкономят вам место.
+
+### Create Enchantment Industry Fabric
+
+![chrome_K8ykQ7Rxkh](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/a51f7032-8ce6-42de-a1d7-544aa2681f54)
+
+Автоматическое зачарование с помощью Create
+
+### Create Big Cannons
+
+![chrome_PBP8avN63e](https://github.com/BlockBustNeur/NeuralisCraft/assets/171439363/309aa996-60e2-4c3a-ad91-826977a5a40c)
+
+Мод Minecraft для создания больших пушек с помощью мода Create.
+
