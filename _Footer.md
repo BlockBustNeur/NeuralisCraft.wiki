@@ -1,1 +1,1 @@
-что то лол
+сайт проекта http://neuraliscraft.ru/
