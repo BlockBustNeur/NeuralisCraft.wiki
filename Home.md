@@ -8,10 +8,12 @@
 
 версия игры: 1.20.1
 загрузчик модов: fabric
+
 имя сервера: 
 NeuralisCraft
+
 ip сервера:
-185.9.145.248:28355
+_185.9.145.248:28355_
 
 
 сборка: https://modrinth.com/modpack/neuraliscraft
