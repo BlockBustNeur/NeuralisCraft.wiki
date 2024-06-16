@@ -13,7 +13,7 @@
 NeuralisCraft
 
 ip сервера:
-_185.9.145.248:28355_
+_neuraliscraft.online:28355_
 
 
 сборка: https://modrinth.com/modpack/neuraliscraft
